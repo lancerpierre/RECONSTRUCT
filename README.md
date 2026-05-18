@@ -1,7 +1,7 @@
 
-  # Create RECONSTRUCT™ landing page
+  # RECONSTRUCT™ with Lancer Pierre
 
-  This is a code bundle for Create RECONSTRUCT™ landing page. The original project is available at https://www.figma.com/design/Otl2Db2Ni9r5tJcAn6gWbd/Create-RECONSTRUCT%E2%84%A2-landing-page.
+  This is a code bundle for RECONSTRUCT™ with Lancer Pierre. The original project is available at https://www.figma.com/design/Otl2Db2Ni9r5tJcAn6gWbd/RECONSTRUCT%E2%84%A2-with-Lancer-Pierre.
 
   ## Running the code
 

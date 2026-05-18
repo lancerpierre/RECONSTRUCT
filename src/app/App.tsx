@@ -18,21 +18,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-neutral-950 text-neutral-50 overflow-x-hidden relative">
-      {/* Navigation */}
-      <motion.nav
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 0.3 }}
-        className="fixed top-8 left-8 z-50"
-      >
-        <a
-          href="https://www.lancerpierre.com"
-          className="inline-flex items-center gap-2 px-6 py-3 bg-neutral-900/80 backdrop-blur-md border border-neutral-700 hover:border-amber-500/50 text-neutral-300 hover:text-amber-400 transition-all duration-300 text-sm"
-        >
-          <span>← Home</span>
-        </a>
-      </motion.nav>
-
       {/* Scroll Progress Indicator */}
       <motion.div
         className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-600 via-yellow-400 to-amber-600 transform origin-left z-50 shadow-lg shadow-amber-500/50"
@@ -45,6 +30,21 @@ export default function App() {
       </div>
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center px-6 overflow-hidden">
+        {/* Navigation */}
+        <motion.nav
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="absolute top-8 left-8 z-20"
+        >
+          <a
+            href="https://www.lancerpierre.com"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-neutral-900/80 backdrop-blur-md border border-neutral-700 hover:border-amber-500/50 text-neutral-300 hover:text-amber-400 transition-all duration-300 text-sm"
+          >
+            <span>← Home</span>
+          </a>
+        </motion.nav>
+
         <div className="absolute inset-0 w-full h-full">
           <div
             className="absolute inset-0 bg-cover bg-center"
@@ -96,7 +96,7 @@ export default function App() {
             className="pt-8"
           >
             <motion.a
-              href="https://buy.stripe.com/cNi28rc266rx7yGfnD7Re02"
+              href="https://buy.stripe.com/eVq6oH4zEdTZ1aigrH7Re04"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 px-10 py-5 bg-neutral-50 hover:!bg-amber-400 text-neutral-950 transition-all duration-500 shadow-2xl hover:shadow-amber-500/50 text-lg"
@@ -115,7 +115,7 @@ export default function App() {
             className="pt-6"
           >
             <p className="text-sm tracking-widest uppercase bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-300 bg-clip-text text-transparent">
-              Launching June 6, 2026
+              Launching July 6, 2026
             </p>
           </motion.div>
 
@@ -609,9 +609,9 @@ export default function App() {
               </div>
 
               <div className="space-y-3 relative z-10">
-                <div className="text-4xl font-light tracking-tight bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent">$4,800 USD</div>
+                <div className="text-4xl font-light tracking-tight bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent">$1,440 USD</div>
                 <div className="text-neutral-500 text-sm">or</div>
-                <div className="text-2xl font-light bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent">3 payments of $1,600 USD</div>
+                <div className="text-2xl font-light bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent">3 payments of $480 USD</div>
               </div>
 
               <p className="text-neutral-300 text-sm leading-relaxed pt-4 relative z-10">
@@ -619,7 +619,7 @@ export default function App() {
               </p>
 
               <motion.a
-                href="https://buy.stripe.com/cNi28rc266rx7yGfnD7Re02"
+                href="https://buy.stripe.com/eVq6oH4zEdTZ1aigrH7Re04"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group w-full mt-6 px-8 py-4 bg-neutral-50 hover:!bg-amber-400 text-neutral-950 transition-all duration-300 flex items-center justify-center gap-2 shadow-xl hover:shadow-amber-500/50"
@@ -646,7 +646,7 @@ export default function App() {
               </div>
 
               <div className="space-y-3 relative z-10">
-                <div className="text-4xl font-light tracking-tight bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent">$450 USD</div>
+                <div className="text-4xl font-light tracking-tight bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 bg-clip-text text-transparent">$144 USD</div>
                 <div className="text-sm text-neutral-500">90-Minute Deep Dive</div>
               </div>
 
@@ -659,7 +659,7 @@ export default function App() {
               </p>
 
               <motion.a
-                href="https://buy.stripe.com/cNieVd7LQ8zF8CKgrH7Re03"
+                href="https://buy.stripe.com/aFadR9feibLRaKS0sJ7Re05"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group w-full mt-6 px-8 py-4 border border-neutral-600 text-neutral-50 transition-all duration-300 flex items-center justify-center gap-2 relative overflow-hidden z-20"
@@ -811,7 +811,7 @@ export default function App() {
             className="pt-8"
           >
             <motion.a
-              href="https://buy.stripe.com/cNi28rc266rx7yGfnD7Re02"
+              href="https://buy.stripe.com/eVq6oH4zEdTZ1aigrH7Re04"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 px-12 py-6 bg-neutral-50 hover:!bg-amber-400 text-neutral-950 transition-all duration-500 text-lg shadow-2xl hover:shadow-amber-500/50"
